@@ -127,3 +127,49 @@ h5 {
   -webkit-transform: translate(-100px, -100px) scale(1) translate(100px, 100px);
   transform: translate(-100px, -100px) scale(1) translate(100px, 100px);
 }
+
+/* ---- SEO refactor: h1 now used for main page headings; mirror the theme's former h2/h3 styles ---- */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.fixed-info-container h1 {
+    font-family: 'BebasNeue';
+    float: left;
+    text-align: left;
+    font-size: 40px;
+    width: 100%;
+    color: #292929;
+    margin-top: 20px;
+    margin-bottom: -15px;
+    text-transform: none;
+    font-weight: normal;
+    line-height: inherit;
+}
+
+.parallax-section h1 {
+    color: #fff;
+    font-size: 42px;
+    font-weight: 300;
+    font-family: 'FuturaPT-Book';
+    line-height: inherit;
+    text-transform: uppercase;
+}
+
+.custom-inner h1 {
+    color: #fff;
+    text-align: left;
+    font-size: 3.2em;
+    font-weight: 300;
+    font-family: 'FuturaPT-Book';
+    line-height: inherit;
+    text-transform: uppercase;
+}
