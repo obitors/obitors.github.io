@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://obitors.com/</loc>
-    <lastmod>2026-08-22</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://obitors.com/aboutme.html</loc>
@@ -17,8 +17,12 @@
     <lastmod>2026-08-22</lastmod>
   </url>
   <url>
-    <loc>https://obitors.com/Product.html</loc>
-    <lastmod>2026-08-22</lastmod>
+    <loc>https://obitors.com/Architecture.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://obitors.com/Paisight.html</loc>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://obitors.com/photography.html</loc>
@@ -79,5 +83,13 @@
   <url>
     <loc>https://obitors.com/Privacy.html</loc>
     <lastmod>2026-08-22</lastmod>
+  </url>
+  <url>
+    <loc>https://obitors.com/paisight-privacy.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://obitors.com/paisight-support.html</loc>
+    <lastmod>2026-12-18</lastmod>
   </url>
 </urlset>
