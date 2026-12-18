@@ -57,13 +57,18 @@
     <meta name="twitter:image" content="https://1.bp.blogspot.com/-1yR5QoEvQyQ/XQc1bOiAWEI/AAAAAAAAAjk/pdJDnoln7PAt4TSEp3qNkFnI_9gQRjvrACLcBGAs/s800/Resto2-min.jpg" />
 
     <!--=============== css links OBITORS  ===============-->
-<!--=============== favicon, fonts, css OBITORS  ===============-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-    <link type="text/css" rel="stylesheet" href="css/site.css?v=3">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link type="text/css" rel="stylesheet" href="css/reset.css">
+    <link type="text/css" rel="stylesheet" href="css/plugins.css">
+    <link type="text/css" rel="stylesheet" href="css/style.css">
+    <link type="text/css" rel="stylesheet" href="css/yourstyle.css">
+    <!--=============== favicon, fonts, css OBITORS  ===============-->
     <link rel="shortcut icon" href="images/favicon-image.png">
-<script type="application/ld+json">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Roboto+Mono:400,400italic,700italic,700%7CNothing+You+Could+Do&display=swap" rel="stylesheet">
+    <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -110,48 +115,103 @@
 </head>
 
 <body>
-    <div class="wrap">
-        <header class="top">
-            <a class="logo" href="index.html"><img src="images/obitors.png" alt="OBITORS - Ashutosh Agrawal" width="123" height="50"></a>
-            <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
-            <nav class="menu" id="menu">
-                <a href="index.html">Home</a>
-                <a href="Architecture.html" class="on">Architecture</a>
-                <a href="UIUX.html">UI/UX</a>
-                <a href="photography.html">Photography</a>
-                <a href="aboutme.html">About me</a>
-                <a href="contact.html">Contact</a>
-                <a href="Privacy.html">Privacy</a>
-            </nav>
+    <!--Loader  -->
+    <div class="loader">
+        <!--<i class="fa fa-refresh fa-spin"></i>-->
+        <i class="fa fa-cog fa-spin fa-3x fa-fw"></i>
+        <span class="sr-only">Loading...</span>
+    </div>
+    <!--Loader end  -->
+    <!--================= main start ================-->
+    <div id="main">
+        <!--=============== header ===============-->
+        <header>
+            <!-- Header inner  -->
+            <div class="header-inner">
+                <!-- Logo  -->
+                <div class="logo-holder">
+                    <a href="index.html"><img src="images/obitors.png" alt="OBITORS - Ashutosh Agrawal"></a>
+                </div>
+                <!--Logo end  -->
+                <!--Navigation  -->
+                <div class="nav-button-holder">
+                    <div class="nav-button vis-m"><span></span><span></span><span></span></div>
+                </div>
+
+                <div class="nav-holder">
+                    <nav>
+                        <ul>
+                            <li><a href="index.html" class="act-link">Home</a></li>
+                            <li><a href="UIUX.html">UI/UX</a></li>
+                            <li><a href="Product.html">Product</a></li>
+                            <li><a href="photography.html">Photography</a></li>
+                            <li><a href="aboutme.html">About me </a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                            <!--<li><a href="blog.html">Blog</a></li>-->
+                            <li><a href="http://ashutoshagrawal.in" target="_blank">Visit Website</a> </li> </ul> </nav> </div> <!--navigation end -->
+                </div>
+                <!--Header inner end  -->
         </header>
-        <main>
-            <section class="page-hero">
-                <span class="pill">Architecture &middot; Studio Project</span>
-                <h1 class="display">Boutique Restaurant</h1>
-            </section>
-            <div class="meta">
-                <div><b>Category</b>Studio Project</div>
-                <div><b>Date</b>13 sep 2018</div>
-                <div><b>Guide</b>Prof. Jaydip Barman</div>
-                <div><b>Location</b>Udaipur, Rajsthan, India</div>
-            </div>
-            <section class="gal" aria-label="Project images">
-                <figure><img src="https://1.bp.blogspot.com/-1yR5QoEvQyQ/XQc1bOiAWEI/AAAAAAAAAjk/pdJDnoln7PAt4TSEp3qNkFnI_9gQRjvrACLcBGAs/s1920/Resto2-min.jpg" alt="Boutique Restaurant"></figure>
-                <figure><img src="https://1.bp.blogspot.com/-l8ww7j_r4BY/XQc1a8PEWeI/AAAAAAAAAjg/LHu5HmSlBsYzzjPrfY-Vih97BQJhSdxPQCLcBGAs/s1600/Resto3-min.jpg" alt="Boutique Restaurant - Resto3" loading="lazy" decoding="async"></figure>
-                <figure><img src="https://1.bp.blogspot.com/-EOmjZ3aSKvE/XQc1b9kgr4I/AAAAAAAAAjo/nDz-6U4iVMUGKJO8I8y2W-2d6gwJyVntwCLcBGAs/s1600/Resto4-min.jpg" alt="Boutique Restaurant - Resto4" loading="lazy" decoding="async"></figure>
-                <figure><img src="https://1.bp.blogspot.com/-h5sgBfxQ34s/XQc1cGrETII/AAAAAAAAAjs/i__3ksoeGvAKFFC-SKy_H8bTf-jTmEkiACLcBGAs/s1600/Resto5-min.jpg" alt="Boutique Restaurant - Resto5" loading="lazy" decoding="async"></figure>
-                <figure><img src="https://1.bp.blogspot.com/-3HRLXKNQ_Bc/XQc1cIxtEMI/AAAAAAAAAjw/PGAZPDVHls0Z-BrvmZFDQhK9-9GoD6KFACLcBGAs/s1600/Resto6-min.jpg" alt="Boutique Restaurant - Resto6" loading="lazy" decoding="async"></figure>
-            </section>
-            <section class="prose-card">
-                <div class="prose">
-<h3>Concept Development</h3>
+        <!--header end -->
+            <!--=============== content-holder ===============-->
+            <div class="content-holder elem scale-bg2 transition3">
+                <!--=============== content  ===============-->
+                <div class="content">
+                    <!--section  page title   -->
+                    <section class="parallax-section">
+                        <div class="overlay"></div>
+                        <div class="bg" style="background-image:url(https://1.bp.blogspot.com/-1yR5QoEvQyQ/XQc1bOiAWEI/AAAAAAAAAjk/pdJDnoln7PAt4TSEp3qNkFnI_9gQRjvrACLcBGAs/s1920/Resto2-min.jpg)" data-top-bottom="transform: translateY(200px);" data-bottom-top="transform: translateY(-200px);"></div>
+                        <div class="container">
+                            <h1>BOUTIQUE RESTAURANT</h1>
+                            <div class="separator"></div>
+                            <h3 class="subtitle">Studio Project</h3>
+                        </div>
+                        <a class="custom-scroll-link sect-scroll" href="#sec1"><i class="fa fa-angle-double-down"></i></a>
+                    </section>
+                    <!--section  page title end  -->
+                    <div class="sections-bg"></div>
+                    <section id="sec1">
+                        <div class="container column-container">
+                            <div class="row">
+                                <div class="col-md-7">
+                                    <article>
+                                        <ul class="blog-title">
+                                            <li>Browse Images</li>
+                                        </ul>
+                                        <div class="blog-media">
+                                            <div class="custom-slider-holder">
+                                                <div class="custom-slider owl-carousel">
+                                                    <div class="item">
+                                                        <img src="https://1.bp.blogspot.com/-1yR5QoEvQyQ/XQc1bOiAWEI/AAAAAAAAAjk/pdJDnoln7PAt4TSEp3qNkFnI_9gQRjvrACLcBGAs/s800/Resto2-min.jpg" class="respimg" alt="Boutique Restaurant - Resto2">
+                                                    </div>
+                                                    <div class="item">
+                                                        <img src="https://1.bp.blogspot.com/-l8ww7j_r4BY/XQc1a8PEWeI/AAAAAAAAAjg/LHu5HmSlBsYzzjPrfY-Vih97BQJhSdxPQCLcBGAs/s800/Resto3-min.jpg" class="respimg" alt="Boutique Restaurant - Resto3" loading="lazy" decoding="async">
+                                                    </div>
+                                                    <div class="item">
+                                                        <img src="https://1.bp.blogspot.com/-EOmjZ3aSKvE/XQc1b9kgr4I/AAAAAAAAAjo/nDz-6U4iVMUGKJO8I8y2W-2d6gwJyVntwCLcBGAs/s800/Resto4-min.jpg" class="respimg" alt="Boutique Restaurant - Resto4" loading="lazy" decoding="async">
+                                                    </div>
+                                                    <div class="item">
+                                                        <img src="https://1.bp.blogspot.com/-h5sgBfxQ34s/XQc1cGrETII/AAAAAAAAAjs/i__3ksoeGvAKFFC-SKy_H8bTf-jTmEkiACLcBGAs/s800/Resto5-min.jpg" class="respimg" alt="Boutique Restaurant - Resto5" loading="lazy" decoding="async">
+                                                    </div>
+                                                    <div class="item">
+                                                        <img src="https://1.bp.blogspot.com/-3HRLXKNQ_Bc/XQc1cIxtEMI/AAAAAAAAAjw/PGAZPDVHls0Z-BrvmZFDQhK9-9GoD6KFACLcBGAs/s800/Resto6-min.jpg" class="respimg" alt="Boutique Restaurant - Resto6" loading="lazy" decoding="async">
+                                                    </div>
+                                                </div>
+                                                <div class="customNavigation">
+                                                    <a class="prev-slide"><i class="fa fa-angle-left"></i></a>
+                                                    <a class="next-slide"><i class="fa fa-angle-right"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="blog-text">
+                                            <h3>Concept Development</h3>
                                             <p align="justify">
                                                 The intention was to create a design that invites people and create focal point towards the display screens and the main vegetation area located at the center of the restaurant. The restaurant is designed in a manner that can merge latest technology with the nature. The Display screens are intended to follow the modern technology like introduction of OLED’s and artificial daylighting</p>
                                             <p>The special LEDs are used to light up the sky and clouds, then transform them to translucence and 3D vision appearance, so the performance of skylight is very much similar with real sky and clouds.</p>
                                             <p>Humans are deeply social creatures and most of our daily actions and interections happens in light. The Psycological value of daylight is more than that of artificial daylighting for that Artificial daylighting is introduced in the design</p>
                                             <h3>Artificial Daylighting</h3>
-                                            <div>
-                                                <img src="https://1.bp.blogspot.com/-yf0xYIP4aWo/XQc1cQS4hrI/AAAAAAAAAj0/xMLcotamSe8KUu7vidbT08s7t2iBYzo1QCLcBGAs/s700/RestoC1-min.jpg" alt="library Concept" loading="lazy" decoding="async">
+                                            <div class="item">
+                                                <img src="https://1.bp.blogspot.com/-yf0xYIP4aWo/XQc1cQS4hrI/AAAAAAAAAj0/xMLcotamSe8KUu7vidbT08s7t2iBYzo1QCLcBGAs/s700/RestoC1-min.jpg" class="respimgmod" alt="library Concept" width="300" height="250" loading="lazy" decoding="async">
                                             </div>
                                             <p>Daylight is the most important lighting source to us, has accompanied us for centuries. Nowadays, studies have showed that daylight has great impact on our health, not only just give us light, but also improve our mood and physical health. EWINDOW is an artificial daylight system, follows the features of daylight, aim to complement daylighting in many cases. Because daylight vary significantly with time, seasons, latitude and architecture structure.
                                             </p>
@@ -162,18 +222,19 @@
                                             <p>Almost everything under the sun follows the rhythms of the sun. The biological clock is involved in many aspects of our complex physiology. We now know that all multicellular organisms, including humans, utilize a similar mechanism to control circadian rhythms. Alarge proportion of our genes are regulated by the biological clock and , consequently, a carefully calibrated circadian rhythm adapts our physiology to the different phases of the day.</p>'
                                             <h4>Natural Lighting</h4>
                                             <p>Daylight has great impact on our lives and it is an essential part of architecture. But it varies with many factors, such as architectures, latitude, climate, seasons. As an artificial lighting source, EWINDOW don’t have these restrictions. It’s feasible to bring more daylighting to people. I’s also a good new to architecture designers and lighting designers. EWINDOW will release them from these restrictions, free them to introduce daylight lighting into architecture, inspire designers to accomplish more creative jobs.</p>
+
                                             <div class="cont">
-                                                <div>
+                                                <div class="row">
                                                     <h3>Interior Landscaping</h3>
-                                                    <div>
-                                                        <div class="respimgland"><img src="https://1.bp.blogspot.com/-Nud2UVL3MzE/XQc1cc7ZhLI/AAAAAAAAAj4/F2j7pnBFLxkZomUdEcLW7ocxp3NIHNYTACLcBGAs/s150/RestoLand1-min.jpg" alt="Boutique Restaurant - RestoLand1" loading="lazy" decoding="async"></div>
+                                                    <div class="column2">
+                                                        <div class="respimgland"><img src="https://1.bp.blogspot.com/-Nud2UVL3MzE/XQc1cc7ZhLI/AAAAAAAAAj4/F2j7pnBFLxkZomUdEcLW7ocxp3NIHNYTACLcBGAs/s150/RestoLand1-min.jpg" height="100" alt="Boutique Restaurant - RestoLand1" loading="lazy" decoding="async"></div>
                                                         <p><b>Split-Leaf Philodendron</b><br>
                                                             Height: 1.7m<br>
                                                             Texture: Large Leaves<br>
                                                             Branching: Main branch going upwards</p>
                                                     </div>
-                                                    <div>
-                                                        <div class="respimgland"><img src="https://1.bp.blogspot.com/-SiCakvZpK2Q/XQc1cqphclI/AAAAAAAAAj8/i9w2X50pXd0Es8D8gX204FuJSexymg6YACLcBGAs/s150/RestoLand2-min.jpg" alt="Boutique Restaurant - RestoLand2" loading="lazy" decoding="async"></div>
+                                                    <div class="column2">
+                                                        <div class="respimgland"><img src="https://1.bp.blogspot.com/-SiCakvZpK2Q/XQc1cqphclI/AAAAAAAAAj8/i9w2X50pXd0Es8D8gX204FuJSexymg6YACLcBGAs/s150/RestoLand2-min.jpg" height="100" alt="Boutique Restaurant - RestoLand2" loading="lazy" decoding="async"></div>
                                                         <div class="lcontent">
                                                             <p><b>Fiddle Leaf Fig</b><br>
                                                                 Height: 1.3m<br>
@@ -182,16 +243,16 @@
                                                         </div>
                                                     </div>
                                                 </div>
-                                                <div>
-                                                    <div>
-                                                        <div class="respimgland"><img src="https://1.bp.blogspot.com/-GiPENDav3tQ/XQc1ck9f1dI/AAAAAAAAAkA/yjYaytyTrhgde63BPg1x6XX61ZrlcEcaACLcBGAs/s150/RestoLand3-min.jpg" alt="Boutique Restaurant - RestoLand3" loading="lazy" decoding="async"></div>
+                                                <div class="row">
+                                                    <div class="column2">
+                                                        <div class="respimgland"><img src="https://1.bp.blogspot.com/-GiPENDav3tQ/XQc1ck9f1dI/AAAAAAAAAkA/yjYaytyTrhgde63BPg1x6XX61ZrlcEcaACLcBGAs/s150/RestoLand3-min.jpg" height="100" alt="Boutique Restaurant - RestoLand3" loading="lazy" decoding="async"></div>
                                                         <p><b>Maidenhair Fern</b><br>
                                                             Height: 1.5m<br>
                                                             Texture: Small Leaves<br>
                                                             Branching: Foliage going downwards</p>
                                                     </div>
-                                                    <div>
-                                                        <div class="respimgland"><img src="https://1.bp.blogspot.com/-we2EuzgZejY/XQc1dDOmziI/AAAAAAAAAkE/VlzTEEMXAjIMCUO209lnSQJWgZBSJnvMwCLcBGAs/s150/RestoLand4-min.jpg" alt="Boutique Restaurant - RestoLand4" loading="lazy" decoding="async"></div>
+                                                    <div class="column2">
+                                                        <div class="respimgland"><img src="https://1.bp.blogspot.com/-we2EuzgZejY/XQc1dDOmziI/AAAAAAAAAkE/VlzTEEMXAjIMCUO209lnSQJWgZBSJnvMwCLcBGAs/s150/RestoLand4-min.jpg" height="100" alt="Boutique Restaurant - RestoLand4" loading="lazy" decoding="async"></div>
                                                         <p><b>Golden Pothos</b><br>
                                                             Height: 0.6m<br>
                                                             Texture: Large Leaves<br>
@@ -215,31 +276,140 @@
                                             <p>Gypsum board is the premier building material for wall, ceiling, and partition systems in residential, institutional, and commercial structures and is designed to provide a monolithic surface when joints and fastener heads are covered with a joint treatment system.</p>
                                             <h4>Kajaria floor tiles</h4>
                                             <p>Kajaria Ceramics’ range of luxurious floor tiles integrates technological expertise with exquisite designs. Each tile is crafted using ultra-modern technology to ensure high quality. These premium floor tiles come in a variety of unique designs and sizes .</p>
+
                                             <blockquote>
                                                 <p>
                                                     “I think technology really increased human ability. But technology cannot produce compassion.<br><br><i>Dalai Lama</i>
                                                 </p>
                                             </blockquote>
-                    <p><br><a href="https://www.facebook.com/#">Ashutosh Agrawal</a></p>
+                                        </div>
+                                    </article>
+                                    <!--
+                                    <div class="post-author">
+                                        <div class="author-img">
+                                            <img alt='' src="images/blog/1.jpeg" loading="lazy" decoding="async">
+                                        </div>
+                                        <div class="author-content">
+                                            <h5><a href="https://www.facebook.com/#">Ashutosh Agrawal</a></h5>
+                                            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum. </p>
+                                        </div>
+                                    </div>
+-->
+                                    <div class="content-nav blg-nav">
+                                        <ul>
+                                            <li><a href="blog-single.html"><i class="fa fa-long-arrow-left"></i></a></li>
+                                            <li><span>/</span></li>
+                                            <li><a href="blog-single.html"><i class="fa fa-long-arrow-right"></i></a></li>
+                                        </ul>
+                                        <div class="p-all">
+                                            <a href="blog.html"><i class="fa fa-th-large"></i></a>
+                                        </div>
+                                    </div>
+                                    <div class="comment-form-holder">
+                                        <h3>Leave A Comment</h3>
+                                    </div>
+                                    <div id="disqus_thread"></div>
+                                    <div id="replybox"></div>
+                                </div>
+                                <!--================= sidebar  ================-->
+                                <div class="col-md-4">
+                                    <div class="sidebar">
+                                        <!-- widget -->
+                                        <div class="widget">
+                                            <div class="searh-holder">
+                                                <form action="#" class="searh-inner">
+                                                    <input name="se" id="se" type="text" class="search" placeholder="Search.." value="Search..." />
+                                                    <button class="search-submit" id="submit_btn"><i class="fa fa-search transition"></i> </button>
+                                                </form>
+                                            </div>
+                                        </div>
+                                        <!-- widget -->
+                                        <div class="widget">
+                                            <h3>Ashutosh Agrawal</h3>
+                                            <div class="clearfix"></div>
+                                            <img src="images/bg/4.jpg" class="respimg waimg" alt="Boutique Restaurant - project image" loading="lazy" decoding="async">
+                                            <p>Hey there, my name is Ashutosh Agrawal, Architecture student at IIT Kharagpur. I solve design problems and implement their technical solutions. My specialization covers UI/UX, Architectural Design, Visualization, Android Porting and front-end development: HTML, CSS, and JavaScript.</p>
+                                        </div>
+                                        <!-- widget -->
+                                        <div class="widget">
+                                            <h3>Info</h3>
+                                            <ul class="project-details">
+                                                <li>
+                                                    <i class="fa fa-bicycle"></i>
+                                                    <div class="pd-holder">
+                                                        <h5>Category : Studio Project</h5>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <i class="fa fa-calendar"></i>
+                                                    <div class="pd-holder">
+                                                        <h5>Date : 13 sep 2018</h5>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <i class="fa fa-paw"></i>
+                                                    <div class="pd-holder">
+                                                        <h5>Guide : Prof. Jaydip Barman</h5>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <i class="fa fa-map-o"></i>
+                                                    <div class="pd-holder">
+                                                        <h5>Location : Udaipur, Rajsthan, India</h5>
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- end sidebar -->
+                            </div>
+                        </div>
+                    </section>
                 </div>
-            </section>
-            <section class="next">
-                <div><span class="pill" style="background:#2a2a31;color:#d9d9df">Studio Project</span><h2 class="h2" style="margin-top:18px">Boutique Restaurant</h2></div>
-                <div class="actions" style="margin-top:0"><a class="btn light" href="Restaurant.html">&larr; Project overview</a><a class="btn" style="background:#2a2a31" href="Architecture.html">All architecture</a></div>
-            </section>
-        </main>
-        <footer class="foot">
-            <span>&#169; OBITORS</span>
-            <nav>
-                <a href="mailto:ashutosh@obitors.com">ashutosh@obitors.com</a>
-                <a href="http://ashutoshagrawal.in" rel="external" target="_blank">ashutoshagrawal.in</a>
-                <a href="https://www.instagram.com/obitors/" rel="external" target="_blank">Instagram</a>
-                <a href="https://facebook.com/ASHUTOSH.OBITORS" rel="external" target="_blank">Facebook</a>
-                <a href="https://in.pinterest.com/obitors2/" rel="external" target="_blank">Pinterest</a>
-            </nav>
+                <!-- Content end  -->
+                <!-- Share container  -->
+                <div class="share-container  isShare" data-share="['facebook','pinterest','googleplus','twitter','linkedin']"></div>
+            </div>
+            <!-- content holder end -->
+        </div>
+        <!-- wrapper end -->
+        <div class="left-decor"></div>
+        <div class="right-decor"></div>
+        <!--=============== Footer ===============-->
+        <footer>
+            <div class="policy-box">
+                <span>&#169; OBITORS </span>
+                <ul>
+                    <li><a href="https://ashutoshagrawal.in">ashutoshagrawal.in</a></li>
+                    <li><a href="ashutosh@obitors.com">ashutosh@obitors.com</a></li>
+                    <li>+91-8348994448</a></li>
+                </ul>
+            </div>
+            <!-- footer social -->
+            <div class="footer-social">
+                <ul>
+                    <li><a href="https://facebook.com/ASHUTOSH.OBITORS" target="_blank"><i class="fa fa-facebook"></i></a></li>
+                    <li><a href="https://www.instagram.com/obitors/" target="_blank"><i class="fa fa-instagram"></i></a></li>
+                    <li><a href="https://in.pinterest.com/obitors2/" target="_blank"><i class="fa fa-pinterest"></i></a></li>
+                </ul>
+            </div>
+            <!-- footer social end -->
+            <div class="to-top"><i class="fa fa-angle-up"></i></div>
         </footer>
+        <!-- footer end -->
     </div>
-    <script src="js/site.js"></script>
+    <!-- Main end -->
+    <!--=============== scripts  ===============-->
+    <script type="text/javascript" src="js/jquery.min.js"></script>
+    <script type="text/javascript" src="js/plugins.js"></script>
+    <script type="text/javascript" src="js/scripts.js"></script>
+    <script>
+        window.replybox = {
+            site: 'me9BbpyY3Z',
+        };
+    </script>
+    <script src="https://cdn.getreplybox.com/js/embed.js"></script>
 </body>
 
 </html>
