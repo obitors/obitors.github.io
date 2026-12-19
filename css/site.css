@@ -247,9 +247,11 @@ figcaption small { color: #77777f; font-size: 13px; font-weight: 400; margin-lef
   .menu { display: none; width: 100%; flex-direction: column; border-radius: 26px; padding: 10px; }
   .menu.open { display: flex; }
   .menu a { padding: 12px 16px; }
-  .feat { grid-template-columns: 1fr; padding: 40px 32px 0; }
+  .feat { grid-template-columns: minmax(0, 1fr); padding: 40px 32px 0; }
   .feat .btn { margin-bottom: 36px; }
   .phs { justify-content: center; max-height: 420px; }
+  .phs .ph { width: calc((100% - 52px) / 3); max-width: 250px; }
+  .stage .ph { width: calc((100% - 132px) / 3); max-width: 280px; }
   .sec-head { grid-template-columns: 1fr; gap: 20px; }
   .s2, .s3, .s4 { grid-column: span 6; }
   .masonry { columns: 2; }
@@ -270,10 +272,13 @@ figcaption small { color: #77777f; font-size: 13px; font-weight: 400; margin-lef
   .prose blockquote p { font-size: 24px; }
   .meta { grid-template-columns: 1fr 1fr; gap: 14px; }
   .card, .tile, .stage, .next { border-radius: 28px; }
-  .phs .ph { width: 200px; }
+  .feat { padding: 32px 24px 0; }
+  .phs { gap: 14px; max-height: 370px; }
+  .phs .ph, .stage .ph { width: calc(50% - 7px); max-width: 200px; padding: 4px; border-radius: 28px; }
+  .phs .ph img, .stage .ph img { border-radius: 24px; }
+  .phs .ph:nth-child(2) { margin-top: 30px; }
   .phs .ph:nth-child(3) { display: none; }
-  .stage { height: 440px; gap: 18px; padding-top: 50px; }
-  .stage .ph { width: 200px; }
+  .stage { height: 420px; gap: 14px; padding: 44px 18px 0; }
   .stage .ph:nth-child(3) { display: none; }
   .tile { height: auto; padding: 32px 26px 0; }
   .tile .shot { height: 340px; gap: 16px; }
