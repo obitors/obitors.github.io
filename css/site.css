@@ -291,3 +291,30 @@ figcaption small { color: #77777f; font-size: 13px; font-weight: 400; margin-lef
   .duo .card { padding: 32px 26px; }
   .next { padding: 44px 28px; margin-top: 76px; }
 }
+
+/* prearticle 2 */
+.feat.paper, .stage.paper { background: linear-gradient(160deg, #ffe2b0 0%, #f9d6c4 36%, #dcebd5 70%, #faf7f2 100%); }
+.stage.paper::after { background: linear-gradient(to top, #f7f3ec 30%, rgba(247, 243, 236, 0)); }
+.amber { background: linear-gradient(160deg, #ffe6bd, #f8eede); }
+.clay { background: linear-gradient(160deg, #f9d9c9, #f7ece4); }
+.sage { background: linear-gradient(160deg, #dcebd5, #f1f4e8); }
+.pine { background: linear-gradient(170deg, #54391f 0%, #47292a 38%, #213a2e 70%, #15110e 100%); color: #fff; }
+.pine p { color: #d6cdc2; }
+.pine .ph { background: #000; box-shadow: 0 0 0 1px #33291f, 0 30px 60px rgba(0, 0, 0, .5); }
+.tile.fit .shot .map { width: min(940px, 100%); border-radius: 18px 18px 0 0; overflow: hidden; box-shadow: 0 30px 60px rgba(60, 40, 20, .16); flex: none; }
+.tile.fit .shot .map img { width: 100%; }
+.vs { background: #fff; border-radius: 30px; padding: 12px 44px; }
+.vs-row { display: grid; grid-template-columns: 210px 1fr 1fr; gap: 34px; padding: 26px 0; border-top: 1px solid #eeece8; align-items: start; }
+.vs-row:first-child { border-top: 0; }
+.vs-row h3 { font-size: 20px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.25; }
+.vs-row p { color: #55555f; font-size: 16.5px; }
+.vs-row p.us { color: #17171c; }
+.vs-head { padding: 22px 0 16px; font-size: 13.5px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #88888f; }
+.vs-head .us { color: #2e6b52; }
+@media (max-width: 760px) {
+  .vs { padding: 6px 26px; }
+  .vs-head { display: none; }
+  .vs-row { grid-template-columns: 1fr; gap: 10px; padding: 24px 0; }
+  .vs-row p::before { content: attr(data-k); display: block; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #88888f; margin-bottom: 2px; }
+  .vs-row p.us::before { color: #2e6b52; }
+}
