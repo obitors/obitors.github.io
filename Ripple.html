@@ -1,0 +1,352 @@
+<!DOCTYPE HTML>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="canonical" href="https://obitors.com/Ripple.html">
+    <title>Ripple - Change-Risk Case Study | Ashutosh Agrawal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="index, follow" />
+    <meta name="description" content="Ripple is a product case study by Ashutosh Agrawal: a layer that knows what a code change puts at risk, and whether that risk is actually covered, for teams shipping AI-written code." />
+    <meta name="author" content="Ashutosh Agrawal" />
+    <meta name="copyright" content="OBITORS. All rights reserved." />
+    <meta name="owner" content="Ashutosh Agrawal" />
+    <meta property="og:site_name" content="OBITORS - Ashutosh Agrawal" />
+    <meta property="og:title" content="Ripple - Change-Risk Case Study | Ashutosh Agrawal" />
+    <meta property="og:url" content="https://obitors.com/Ripple.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:description" content="Ripple is a product case study by Ashutosh Agrawal: a layer that knows what a code change puts at risk, and whether that risk is actually covered, for teams shipping AI-written code." />
+    <meta property="og:image" content="https://obitors.com/images/ripple/01-ripple.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ripple - Change-Risk Case Study | Ashutosh Agrawal" />
+    <meta name="twitter:description" content="Ripple is a product case study by Ashutosh Agrawal: a layer that knows what a code change puts at risk, and whether that risk is actually covered, for teams shipping AI-written code." />
+    <meta name="twitter:image" content="https://obitors.com/images/ripple/01-ripple.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link type="text/css" rel="stylesheet" href="css/site.css?v=7">
+    <link rel="shortcut icon" href="images/favicon-image.png">
+
+    <script>
+            (function (w, d, s, l, i) {
+                w[l] = w[l] || [];
+                w[l].push({
+                    'gtm.start': new Date().getTime(),
+                    event: 'gtm.js'
+                });
+                var f = d.getElementsByTagName(s)[0],
+                    j = d.createElement(s),
+                    dl = l != 'dataLayer' ? '&l=' + l : '';
+                j.async = true;
+                j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+                f.parentNode.insertBefore(j, f);
+            })(window, document, 'script', 'dataLayer', 'GTM-K98VXKJ');
+
+    </script> <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K98VXKJ" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CreativeWork",
+      "name": "Ripple",
+      "url": "https://obitors.com/Ripple.html",
+      "image": "https://obitors.com/images/ripple/01-ripple.png",
+      "description": "Ripple is a product case study by Ashutosh Agrawal: a layer that knows what a code change puts at risk, and whether that risk is actually covered, for teams shipping AI-written code.",
+      "genre": "Product strategy",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://obitors.com/#person",
+        "name": "Ashutosh Agrawal",
+        "url": "https://obitors.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://obitors.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ripple",
+          "item": "https://obitors.com/Ripple.html"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+</head>
+
+<body>
+    <div class="wrap">
+        <header class="top">
+            <a class="logo" href="index.html"><img src="images/obitors.png" alt="OBITORS - Ashutosh Agrawal" width="123" height="50"></a>
+            <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+            <nav class="menu" id="menu">
+                <a href="index.html" class="on">Home</a>
+                <a href="Architecture.html">Architecture</a>
+                <a href="UIUX.html">UI/UX</a>
+                <a href="photography.html">Photography</a>
+                <a href="aboutme.html">About me</a>
+                <a href="contact.html">Contact</a>
+                <a href="Privacy.html">Privacy</a>
+            </nav>
+        </header>
+        <main class="essay">
+            <section class="cs-hero">
+                <span class="pill">Case study</span>
+                <h1 class="display">The bottleneck moved. <em>Correctness lost its author.</em></h1>
+                <p class="lead">AI didn't make engineering faster so much as it severed authorship from understanding. The thesis of this solution: build the layer that knows what a change puts at risk, and whether that risk is actually covered, because the human who used to hold that map is the thing AI removed from the loop.</p>
+                <div class="chips"><span>The Pick &rarr; Full-Application Context &amp; Change-Risk layer</span><span>The Surface &rarr; <b>Ripple</b></span><span>Motion &rarr; engineer-loved &rarr; manager-bought</span></div>
+            </section>
+            <div class="stage signal">
+                <div class="prc">
+                    <div class="prc-top"><i aria-hidden="true"></i><b>Ripple</b><span>on this pull request</span></div>
+                    <p class="prc-say">This change to the <code>OrderStatus</code> enum touches analytics categorization (unverified) and the dashboard filter (covered), and contradicts the non-goal in PRD-114.</p>
+                    <div class="prc-rows">
+                        <div><span>Analytics categorization</span><em class="tag warn">unverified</em></div>
+                        <div><span>Dashboard filter</span><em class="tag ok">covered</em></div>
+                        <div><span>Non-goal in PRD-114</span><em class="tag bad">contradicts requirement</em></div>
+                    </div>
+                    <p class="prc-foot">Test was authored by the same agent as the code; not treated as verification.</p>
+                </div>
+            </div>
+
+            <section class="sec">
+                <div class="sec-head">
+                    <div><span class="pill">Profile chosen &middot; A</span><h2 class="h2">Mid-stage <em>B2B SaaS</em></h2></div>
+                    <p class="muted">I picked A because its situation isn't a case study I have to argue into my worldview; it's my worldview already happening to someone.</p>
+                </div>
+                <div class="pair">
+                    <div class="note"><p>200 engineers shipping weekly, 3,000 Selenium tests at 40% flake, a lead who's stopped trusting the suite, and (the line that decided it) 60% of net-new code written by Cursor and Claude Code, with the tests for that code generated by the same tools rather than the QA team. That last fact is the whole shift in one sentence: the code and the tests now share an author, so they share blind spots, and "tests pass" stops meaning "the behavior is correct."</p></div>
+                    <div class="note"><p>Everything I build below serves A's two felt wounds: the locally-correct change that breaks something three surfaces away, and the wall of red nobody can triage. I deliberately did not pick B, the regulated fintech, because its center of gravity is a compliance report a human writes by hand, a need that mostly existed before AI. A is where the AI-coding shift is the actual cause of the pain, which is the only place my surface earns its existence.</p></div>
+                </div>
+            </section>
+
+            <section class="sec">
+                <div class="sec-head">
+                    <div><span class="pill">A0 &middot; The shift</span><h2 class="h2">AI moved the bottleneck, <em>it didn't remove it</em></h2></div>
+                    <p class="muted">AI generates code and validates a hypothesis faster than anything before it. But all it really did was move the bottleneck off <i>writing code</i> and onto <i>deciding, constraining, reviewing, testing, and owning</i> it, not just for compliance, but for restructuring, refactoring, and long-term maintenance.</p>
+                </div>
+                <div class="pair">
+                    <div class="note"><h3>The developer role moves up one layer</h3><p>AI tools are strong where correctness is easy to judge, weak where product logic, architecture, and edge cases live. The mature use wraps them in guardrails, planning, stepwise execution, logs, tests, review, and human judgment. The immature use ships whatever they hand back.</p><p>The best engineers are becoming <b>system designers, reviewers, test designers, security thinkers, context managers</b>. The weakest becoming <b>prompt operators</b> generating code they cannot safely own.</p></div>
+                    <div class="note"><h3>Both old testing models were built for a world that's gone</h3><p><b>Manual QA</b> assumed a human who understood the app could feel where it was fragile: cognition, not the document. <b>Automation</b> assumed stable selectors, independent human intent encoded in tests, and that speed was the constraint.</p><p>All three broke: the app changes hourly so selectors/locators rot; speed was never the bottleneck; and tests are increasingly written by the same kind of model that wrote the code, reading the same code, so they quietly agree and share blind spots.</p></div>
+                </div>
+                <div class="say">The structural change isn't <b>"more code, faster."</b> It's that the <b>provenance of correctness has collapsed.</b> You used to have a human who understood the code vouching for it. Now you often have nobody: the author can't always reason about what was generated, and the test suite can't be the judge of correctness when it isn't independent of the thing it tests. A test that inherits the code's wrong assumption isn't a safety net; it's a second vote for the same mistake.</div>
+                <div class="say mint"><span class="kick">The missing judge problem</span>Today, AI code passes linters, satisfies type checkers, even ships with tests, then production exposes the assumption nobody validated.</div>
+                <div class="note"><p>There's an organizational version of the same blindness: founders and leads still equate productivity with features shipped, treat testing and compliance as overhead, and blame developers for bugs that are really <b>policy failures</b> about what counts as safe practice and where. For a PM the real shift sits underneath all of it: <b>engineering capacity appears to go up, but product clarity becomes the true constraint.</b> Vague requirements no longer get caught; the AI multiplies ambiguity straight into code.</p></div>
+            </section>
+
+            <section class="sec">
+                <div class="sec-head solo">
+                    <div><span class="pill">A1 &middot; Where traditional QA breaks</span><h2 class="h2">Five breakdowns, and how an agentic platform <em>answers each</em></h2></div>
+                </div>
+                <div class="vs t2">
+                    <div class="vs-row vs-head"><span>Where it breaks</span><span class="us">How agentic AI addresses it</span></div>
+                    <div class="vs-row hot"><h3>1 &middot; Lost independent check on correctness<small>Code &amp; tests share an author, so "tests pass" only means two artifacts agree. Problem: AI code and AI tests "share similar blind spots when they lack business-logic context."</small></h3><p class="us" data-k="How agentic AI addresses it">Build a model of the app grounded in product requirements and invariants, a source of truth <b>not derived from the diff</b>, so correctness is judged against intent, not against a test the same model wrote.</p></div>
+                    <div class="vs-row hot"><h3>2 &middot; Ripple effect: locally correct, silently system-breaking<small>The dropdown story from my own experience (The values I changed using AI of a dropdown changed it on the form and broke features three surfaces away). A change passes its own test and breaks something three surfaces away.</small></h3><p class="us" data-k="How agentic AI addresses it">A learned <b>semantic graph</b> of the app, which fields feed which surfaces, which values are sources of truth, so any change maps automatically to everything downstream it can break. This proves that more real issues and change-awareness is where the catches live.</p></div>
+                    <div class="vs-row"><h3>3 &middot; Coverage no longer maps to requirements at scale<small>A smoke test against one PRD works; it falls apart across a hundred.</small></h3><p class="us" data-k="How agentic AI addresses it">Ingest the PRDs and keep a living <b>requirement &rarr; test traceability map</b>, so "what does this feature promise, and is it still verified?" is always answerable. (Market is nowhere here, still runs in spreadsheets.)</p></div>
+                    <div class="vs-row"><h3>4 &middot; The agent doesn't know the guardrails<small>Pulls data without checking authorization; SQL injection in generated code; HTML injectable via the frontend.</small></h3><p class="us" data-k="How agentic AI addresses it">Treat authz and injection-resistance as <b>first-class invariants</b> the platform checks ("no endpoint returns data the caller isn't authorized for"), not something you hope the prompt remembered.</p></div>
+                    <div class="vs-row"><h3>5 &middot; Real bug vs. flaky test: the signal drowns<small>At this run volume, a wall of distrusted failures is as useless as no tests.</small></h3><p class="us" data-k="How agentic AI addresses it">Classification grounded in <b>expected behavior + run history</b>, so a failure is triaged against what should happen, not retried until it goes green.</p></div>
+                </div>
+                <div class="say">One correction to my own instinct: the part I'd have called irreplaceably human (the tester who connects dots from <b>cognition, not the document</b>) is exactly what a learned application model can now partly reproduce. That's not a reason to keep waiting for human pattern-memory to save us. It's the reason to <b>build the model.</b></div>
+                <div class="say mint"><span class="kick">The single most impactful challenge to solve next</span><b>#1 and #2 are the same problem.</b> The blind-spot problem and ripple effect are one gap seen from two sides. Both need a model of the application that exists independently of the code and the tests, grounded in requirements: <i>"What does this change put at risk, and is that risk actually covered?"</i></div>
+                <div class="trio">
+                    <div class="note"><h3>User pain</h3><p>The dropdown story and the 100-PRD story: the two failures every team on these tools is hitting right now with nothing to catch them. Authoring and self-healing don't touch it.</p></div>
+                    <div class="note"><h3>Market signal</h3><p>Most of the testing tools that emerged in the past two years ships the same two things: test generation from natural language, and self-healing when selectors break, one that operates on the diff and the DOM. <b>Nobody has built the layer that holds a model of the application itself.</b> That gap isn't one they missed; it only exists because of the AI-coding shift, which means the window is open now.</p></div>
+                    <div class="note"><h3>Business impact</h3><p>This is the layer that lets you say <b>"safe to ship" and mean it</b>, backed by developer, tester <i>and</i> PM judgment. Release velocity without fear (the reason teams adopted these tools), churn reduction (escaped defects are what burn trust), deal acceleration ("tell me if this release is safe" is what engineering leaders will pay for), and natural expansion: the more of the customer's app you model, the more you're worth and the harder you are to rip out.</p></div>
+                </div>
+            </section>
+
+            <section class="sec">
+                <div class="sec-head solo">
+                    <div><span class="pill">A2 &middot; The opportunity landscape</span><h2 class="h2">Seven opportunities, one foundation <em>the rest compound on</em></h2></div>
+                </div>
+                <div class="vs t4">
+                    <div class="vs-row vs-head"><span>Opportunity</span><span>Serves</span><span>Scope &amp; verdict</span><span></span></div>
+                    <div class="vs-row hot"><h3>1 &middot; Context / application-model layer<small>Learned, independent model: surfaces, data flows, sources of truth, invariants.</small></h3><p data-k="Serves">QA leads, engineering leaders</p><p class="us" data-k="Scope &amp; verdict">The foundation everything else compounds on. Cross-platform by nature, it reasons about intent, not a DOM.</p><div><em class="tag ok">The pick</em></div></div>
+                    <div class="vs-row"><h3>2 &middot; Requirements &rarr; test traceability<small>Ingest PRDs, map promised vs. verified.</small></h3><p data-k="Serves">PMs, QA</p><p class="us" data-k="Scope &amp; verdict">Kills "can't feed it 100 PRDs"; turns coverage from a vanity number into a risk number.</p><div><em class="tag info">Unlocked by #1</em></div></div>
+                    <div class="vs-row"><h3>3 &middot; Self-healing / intent-based execution<small>Tests that survive UI change.</small></h3><p data-k="Serves">QA engineers</p><p class="us" data-k="Scope &amp; verdict">Real value, but commoditizing and web/mobile-bound. Table stakes, not a moat.</p><div><em class="tag bad">Commoditized</em></div></div>
+                    <div class="vs-row"><h3>4 &middot; Real-bug-vs-flaky judgment &amp; triage<small>A wall of red &rarr; a ranked list.</small></h3><p data-k="Serves">On-call engineers, QA</p><p class="us" data-k="Scope &amp; verdict">High daily relief, but only as good as the expected-behavior model underneath it.</p><div><em class="tag info">Unlocked by #1</em></div></div>
+                    <div class="vs-row"><h3>5 &middot; Agentic test authoring from intent<small>Tests from natural language.</small></h3><p data-k="Serves">Everyone</p><p class="us" data-k="Scope &amp; verdict">Useful, but the cheapest and most crowded surface. A feature, not a wedge.</p><div><em class="tag bad">Crowded</em></div></div>
+                    <div class="vs-row"><h3>6 &middot; Security &amp; authorization invariants<small>The authz skip, the SQL injection, the injectable HTML.</small></h3><p data-k="Serves">Security teams, de-facto infosec owners</p><p class="us" data-k="Scope &amp; verdict">High value: folds cleanly into the context layer as invariants.</p><div><em class="tag info">Folds into #1</em></div></div>
+                    <div class="vs-row"><h3>7 &middot; Coverage where tools are weakest<small>Embedded, QT, low-community stacks.</small></h3><p data-k="Serves">Manufacturing, medical, industrial-control</p><p class="us" data-k="Scope &amp; verdict">Underserved, defensible. "Not everything can be built on React," and an app model reasons about invariants, which embedded systems have too.</p><div><em class="tag info">Unlocked by #1</em></div></div>
+                </div>
+                <div class="say mint"><span class="kick">Why the application-model layer goes first</span>Authoring (5) and healing (3) are already commoditized and platform-locked: building there is building what competitors give away. Release-readiness reporting is only as honest as the layer beneath it, so it can't go first. Traceability (2), flaky-vs-real (4), security invariants (6), and embedded reach (7) are <b>all unlocked by the application model</b>: none work without it, all improve the moment it exists. It's the one bet the others compound on instead of compete with, and the only one that holds across web, mobile, and embedded at once.</div>
+            </section>
+
+            <section class="sec">
+                <div class="sec-head">
+                    <div><span class="pill">B1 &middot; The surface</span><h2 class="h2">The Application Model &amp; <em>Change-Risk Engine</em></h2></div>
+                    <p class="muted">The layer that independently learns the customer's application and, for any change, answers two questions: <b>what does this put at risk, and is that risk covered?</b></p>
+                </div>
+                <div class="note"><p>It holds a living model of the app (surfaces, data flows, sources of truth, invariants) built from the code, the PRDs, analytics, and run history. Crucially, it exists <b>separately from the code and the tests, so it can judge them rather than agree with them.</b> Everything else on the platform reads from it.</p></div>
+                <div class="say">I'm deliberately defining my own surface rather than picking "Context Ingestion" or "Coverage &amp; Traceability" off the list, because both, as written, would exist in a world with <b>no AI coding at all.</b> Requirements-traceability matrices are decades old; pulling PRDs into a data lake is plumbing. Neither is AI-native. My surface only needs to exist <b>because of what AI changed:</b> the ripple engine used to be a human reviewer who held the what-breaks-what map in their head. That human is the thing AI removed.</div>
+                <div class="say mint"><span class="kick">Why it's the only surface that catches the dropdown</span>I add one enum value; the form works; the test passes; analytics categorization silently breaks three surfaces away. Nothing that looks only at the diff, and nothing that regenerates tests from the diff, sees that, because the value was a source of truth. Only a model that <i>knows that fact</i> can flag it. That's the whole bet: the catch lives in the model of the app, not in the tests.</div>
+                <h3 class="sub-h">Surfaces I rejected</h3>
+                <div class="pair">
+                    <div class="note"><em class="tag bad">Rejected</em><h3>Agent surfaces (authoring, planning, healing)</h3><p>Where the money already is, and the surface that is easiest to dismiss: "anyone with Claude, an MCP server, and Playwright builds a passing test in an afternoon." Worse, healing repairs a test so it keeps <i>agreeing</i> with the code, doubling down on the shared blind spot. A feature on top of my surface, not a substitute. It can't go first.</p></div>
+                    <div class="note"><em class="tag warn">Second, not first</em><h3>Release Intelligence &amp; Executive Reporting</h3><p>What a VP Engineering actually buys on: "is this release safe to ship." I'd build it, but it's a presentation layer: a readiness score is only as honest as the model underneath. Ship the dashboard before the model exists and you've built a confident green light over nothing. It's the second thing I build, precisely because it's what sells the first.</p></div>
+                </div>
+                <div class="say">The order is the argument: <b>the model is the moat.</b> Every other surface (traceability, triage, healing, the executive signal) compounds on it the moment it exists, and is hollow without it.</div>
+            </section>
+
+            <section class="sec">
+                <div class="sec-head solo">
+                    <div><span class="pill">B3 &middot; Architecture memo</span><h2 class="h2">Three decisions, each with <em>what I gave up</em></h2></div>
+                </div>
+                <div class="memo">
+                    <span class="kick">Decision 1</span>
+                    <h3>A persistent, structured application model, not an LLM that re-reads the code every run</h3>
+                    <div class="rows">
+                        <div class="r"><em class="tag ok">Chosen</em><p>A durable graph: entities, fields, the surfaces that consume them, which values are sources of truth, the invariants that must hold, and edges back to the requirements that justify them, stored and updated incrementally as diffs land.</p></div>
+                        <div class="r"><em class="tag bad">Rejected</em><p><b>On-demand RAG over the repo.</b> Three reasons: ripple effect <i>is</i> the edges (a relationship that must persist between runs); non-determinism erodes trust ("different answer to the same diff on Tuesday"); and an LLM reading the code to judge the code is the shared-blind-spot trap wearing a different hat.</p></div>
+                        <div class="r"><em class="tag warn">The cost</em><p>The graph is expensive to build and goes stale: a fast-moving repo can outrun it, and a stale model asserting confidence is worse than none. I pay for incremental-update infrastructure and accept a staleness window I keep small. I made the representation <b>semantic, not framework-level</b> (contracts and data flow, not DOM selectors), which is what lets the same model reason about mobile and embedded targets.</p></div>
+                    </div>
+                </div>
+                <div class="memo">
+                    <span class="kick">Decision 2</span>
+                    <h3>Invariants come from independent provenance, not inferred from the codebase</h3>
+                    <div class="rows">
+                        <div class="r"><em class="tag ok">Chosen</em><p>What the model checks ("this field is a source of truth," "no endpoint returns data the caller isn't authorized for") is grounded in requirements, schema constraints, and observed production behavior: sources that exist <b>outside the code.</b></p></div>
+                        <div class="r"><em class="tag bad">Rejected</em><p><b>Code-inferred invariants.</b> They're circular in exactly the way that kills this product: learn "correct" from the code and you bless whatever bug it already contains: the SQL injection becomes the baseline, the missing authz check becomes "normal." The moment the judge learns it's standards from the thing it's judging, it stops being a judge.</p></div>
+                        <div class="r"><em class="tag warn">The cost</em><p>Requirements are incomplete, contradictory or out of date: PRDs lie, and production includes bugs users live with. So grounding the rules outside the code gives me fewer of them to start, and I need a human to confirm a candidate rule before I trust it. I accept that. Ten rules that are genuinely independent of the code are worth more than a hundred that just agree with it.</p></div>
+                    </div>
+                </div>
+                <div class="memo">
+                    <span class="kick">Decision 3</span>
+                    <h3>Risk is computed pre-merge on the diff, not by a daily full suite or post-deploy monitoring</h3>
+                    <div class="rows">
+                        <div class="r"><em class="tag ok">Chosen</em><p>When a PR opens, the engine maps the diff onto the model and returns a ranked answer <i>before the merge</i>: "this change touches these seven invariants, two are unverified, one contradicts PRD-114."</p></div>
+                        <div class="r"><em class="tag bad">Rejected</em><p><b>Nightly full regression or production monitoring.</b> At AI pace, nightly is yesterday's code and a full suite only says something somewhere went red. Monitoring is worse: it catches the dropdown bug <i>after</i> analytics are already wrong, i.e. after the user.</p></div>
+                        <div class="r"><em class="tag warn">The cost</em><p>Precision under a latency budget. Pre-merge puts me in every developer's critical path: slow or noisy and they route around it, and the surface is dead. I spend against a hard latency ceiling and <b>rank by risk</b> rather than dumping every affected node. The failure mode that kills a blocking gate isn't being occasionally wrong, it's crying wolf. Better to surface the three invariants that matter and miss a long-tail one than show forty and get muted.</p></div>
+                    </div>
+                </div>
+                <div class="say">The thread through all three: <b>persist the model so it can remember, keep its sense of truth independent of the code so it can judge, and put the judgment where the change is born so it lands before users do.</b> Each choice cost something (freshness, coverage, latency headroom), and I took those costs on purpose.</div>
+            </section>
+
+            <section class="sec">
+                <div class="sec-head">
+                    <div><span class="pill">B4 &middot; Tech stack &amp; build-vs-buy</span><h2 class="h2">Build the moat, <em>buy the infrastructure</em></h2></div>
+                    <p class="muted">The principle through every call: <b>build the application model and the way I judge correctness; buy or partner for everything that's undifferentiated infrastructure beneath them.</b></p>
+                </div>
+                <div class="vs t3">
+                    <div class="vs-row vs-head"><span>Layer</span><span>Call</span><span>Reasoning</span></div>
+                    <div class="vs-row"><h3>LLMs</h3><div class="tags"><em class="tag">Partner now</em><em class="tag info">Fine-tune later</em></div><p data-k="Reasoning">Frontier API (Claude / GPT-class) does the heavy reasoning: extracting structure into the model, computing change-risk. No foundation-model training. I will <i>not</i> fine-tune a model to infer correctness from code (re-imports the B3-2 circularity). Later, for the pre-merge latency ceiling, fine-tune a small open-weight model (Qwen/Llama) on my own labeled graph edges for the narrow, high-volume job: <i>diff &rarr; affected nodes.</i></p></div>
+                    <div class="vs-row"><h3>Knowledge graph</h3><div class="tags"><em class="tag info">Build ontology</em><em class="tag">Buy engine</em></div><p data-k="Reasoning">The persistent model is the product, so the schema (entities, source-of-truth flags, invariant types, requirement edges) and the incremental updater are proprietary and hand-built. Storage/query is off the shelf: Neo4j or Postgres with a graph layer.</p></div>
+                    <div class="vs-row"><h3>Vector store</h3><div class="tags"><em class="tag">Buy, keep subordinate</em></div><p data-k="Reasoning">Vectors are retrieval, not truth: find the relevant PRD clause, find similar past changes. The explicit guard against RAG-as-the-model: embeddings <i>feed</i> the graph, they don't replace it. Start on pgvector to avoid a second datastore early.</p></div>
+                    <div class="vs-row"><h3>Orchestration</h3><div class="tags"><em class="tag">Buy offline</em><em class="tag info">Build hot path</em></div><p data-k="Reasoning">Building the model is a durable batch job: Temporal / LangGraph is fine, borrow it. But the pre-merge risk path sits in every developer's critical path; I won't pay a framework's hidden latency in a blocking gate. That path is thin code I own end to end.</p></div>
+                    <div class="vs-row"><h3>Eval harness</h3><div class="tags"><em class="tag">Buy runner</em><em class="tag info">Build datasets (the real IP)</em></div><p data-k="Reasoning">Because correctness is judged independently, the evaluation set is the differentiator: curated diffs with known ripple effect and known invariant violations (the dropdown-enum class, the authz-and-injection class). No vendor has this for a given customer's app. Run on Braintrust / Promptfoo; the golden datasets double as fine-tune data.</p></div>
+                    <div class="vs-row"><h3>Observability</h3><div class="tags"><em class="tag">Buy traces</em><em class="tag info">Build decision-quality</em></div><p data-k="Reasoning">LLM tracing, cost, latency are solved: Langfuse / LangSmith, bought. But the metric that governs whether the surface lives or dies (<b>false-positive rate on the gate</b>) is custom, because crying wolf is what gets a blocking gate muted.</p></div>
+                </div>
+                <div class="say">The dependency spine: <b>bought datastores and frontier models at the bottom, my ontology and eval datasets as the proprietary middle, a thin owned real-time path on top.</b></div>
+            </section>
+
+            <section class="sec">
+                <div class="sec-head">
+                    <div><span class="pill">B5 &middot; Solution definition</span><h2 class="h2"><em>Ripple</em></h2></div>
+                    <p class="muted">When a change is proposed, it tells you (inline, before merge) every surface and invariant the change endangers, whether each is covered, and whether anything it does contradicts what the product promised. The application model from B1, turned into a single answer a person reads in ten seconds on a pull request.</p>
+                </div>
+                <div class="pair">
+                    <div class="note"><h3>Primary user</h3><p>The engineer reviewing and merging the change, the tech lead or developer who clicks approve. In the AI-coding world that's the real chokepoint: they're approving code neither they nor anyone else fully reasons about.</p></div>
+                    <div class="note"><h3>Secondary user</h3><p>The engineering manager / QA lead who owns release readiness and reads the aggregate roll-up, without reading a single diff.</p></div>
+                </div>
+                <h3 class="sub-h">From trigger to outcome</h3>
+                <div class="decisions">
+                    <div class="dec"><div class="n">1</div><h3>A pull request opens</h3><p>Authored by a human, by Cursor, or by a Claude Code agent. <b>If possible provenance can be captured here</b>; it matters later.</p></div>
+                    <div class="dec"><div class="n">2</div><h3>The engine maps the diff onto the model</h3><p>Which entities, fields, sources of truth, and invariants does this change actually touch?</p></div>
+                    <div class="dec"><div class="n">3</div><h3>It computes the ripple effect</h3><p>A ranked list of endangered surfaces and invariants, each tagged <em class="tag ok">covered</em> <em class="tag warn">unverified</em> <em class="tag bad">contradicts requirement</em></p></div>
+                    <div class="dec"><div class="n">4</div><h3>It posts inline on the PR</h3><p>"This change to the <code>OrderStatus</code> enum touches analytics categorization (unverified) and the dashboard filter (covered), and contradicts the non-goal in PRD-114."</p></div>
+                    <div class="dec"><div class="n">5</div><h3>The reviewer acts with eyes open</h3><p>Adds a test for the unverified path, one-click hands the gap to the authoring agent, flags the requirement conflict, or approves knowing exactly what they're accepting.</p></div>
+                    <div class="dec"><div class="n">6</div><h3>The decision is written back into the model</h3><p>That path is now covered, that invariant confirmed. The model learns from the merge.</p></div>
+                    <div class="dec"><div class="n">7</div><h3>The manager sees it roll up</h3><p>The release-readiness signal: "N changes this release, 3 touching unverified invariants," without reading a single diff.</p></div>
+                </div>
+                <div class="say mint"><span class="kick">Why Selenium + Claude or Playwright + Cursor cannot do this</span>Those stacks operate on the diff and the DOM. Tell them what to test and they'll author a passing test for the dropdown change itself and report green. What they structurally lack is a <b>persistent, independent model of the application</b>, so they can't know <code>OrderStatus</code> feeds analytics three surfaces away. That knowledge never lived in the code or the test. It lived in a senior engineer's head, exactly what AI removed. Ripple isn't "AI-powered testing"; it's the <b>reconstitution of the world-model the missing reviewer used to carry.</b></div>
+                <h3 class="sub-h">The asymmetry: provenance-aware suspicion</h3>
+                <div class="pair">
+                    <div class="note"><em class="tag ok">Human-written</em><h3>A light second pair of eyes</h3><p>The prior is that the change was intentional and scoped, and the author probably knew the adjacent surfaces. Ripple surfaces the map, confirms coverage, and stays quiet unless something genuinely crosses a boundary. A test the human shipped alongside counts as real, if weak, evidence of intent.</p></div>
+                    <div class="note"><em class="tag warn">Agent-written</em><h3>Sensitivity raised</h3><p>The agent optimized to make the diff pass its own test, with no memory of system invariants and a measurable tendency to skip exactly what bites: authz, input validation, source-of-truth enums, cross-surface contracts. So those invariant classes get up-weighted, and the engine does one thing no human-pace tool would: it <b>refuses to count a test as coverage when the same agent wrote both the code and the test.</b> "Test was authored by the same agent as the code; not treated as verification."</p></div>
+                </div>
+                <div class="say">That asymmetry is the whole point. The platform doesn't just test code faster, it <b>knows who wrote the code, knows what that author is blind to, and tightens precisely where the new world is weakest.</b></div>
+            </section>
+
+            <section class="sec">
+                <div class="sec-head solo">
+                    <div><span class="pill">B6 &middot; Metrics &amp; 6-week validation</span><h2 class="h2">Three metrics, then validate <em>the riskiest assumption</em></h2></div>
+                </div>
+                <div class="trio">
+                    <div class="note"><span class="kick">Adoption</span><h3>Action Rate</h3><p>Of PRs where Ripple surfaced something, what share did the reviewer <b>act on</b> before merge: not "was it shown" (vanity), but "did it change a decision." A near-blocking signal that gets ignored is muted within a week.</p><em class="tag ok end">Hypothesis: &gt;50% of flagged PRs see an action</em></div>
+                    <div class="note"><span class="kick">Business outcome</span><h3>Escaped Cross-Surface Defects / release</h3><p>Ripple-class bugs (locally correct, broke elsewhere) reaching staging/production, on flagged-then-merged changes vs. baseline. The churn-and-trust number. <b>Guardrail: merge cycle time stays flat</b> (if safety costs velocity, nobody keeps it on).</p><em class="tag ok end">vs. pre-tool baseline</em></div>
+                    <div class="note"><span class="kick">Quality / trust</span><h3>Flag Precision</h3><p>Of everything marked at-risk or unverified, what fraction the reviewer confirms as legitimate vs. noise. The single number that decides adoption. <b>I'd rather ship high precision, lower recall</b>: false alarms kill the gate. Recall measured separately against seeded bugs.</p><em class="tag ok end">High precision &gt; high recall</em></div>
+                </div>
+                <h3 class="sub-h">Six weeks, sequenced: validate "can we compute a ripple effect reviewers trust and act on," not build the whole model</h3>
+                <div class="phase"><div class="w">Weeks 1&ndash;2<em class="tag">No build</em></div><div><h3>Research &amp; retro validation</h3><p>Line up two or three existing customer teams (or our own internal engineering teams, dogfooding works here) to validate with. Sit with their reviewers and pull 30&ndash;50 of their already-merged PRs that caused a cross-surface break: the dropdown class. For each, I hand-write the Ripple comment myself, by hand, with no engine behind it, and show it to the reviewer: would this have changed your call? "I'd have caught that" versus "I'd have missed that." If they'd have caught everything on their own, there's no product, and I learn that in week two for the cost of a few conversations. Those same 30&ndash;50 cases become the benchmark set I measure precision against later, and counting how many of these breaks actually escaped to production gives me the baseline number every later improvement is measured against.</p></div></div>
+                <div class="phase"><div class="w">Weeks 3&ndash;4<em class="tag">Thin PoC</em></div><div><h3>One bounded context, shadow / offline</h3><p>Build a narrow application model for a single service: the data model and a handful of invariants, not the whole app. Run in shadow against the last N PRs offline. Measure precision against the golden set and tune. No live gate yet. The question: can the engine reproduce the human's ripple-effect judgment on real diffs?</p></div></div>
+                <div class="phase"><div class="w">Weeks 5&ndash;6<em class="tag ok">Live shadow pilot</em></div><div><h3>Non-blocking PR comments on real PRs</h3><p>Measure all three metrics in the wild: action rate, precision, reviewer trust (survey + observed behavior). Seed a few known cross-surface breaks and one agent-authored-with-bundled-agent-test case to measure recall and confirm the AI-vs-human discount from B5 actually fires.</p></div></div>
+                <div class="say mint"><span class="kick">Go / no-go at end of week 6</span>
+                    <ul>
+                        <li>Action rate clears <b>~50%</b></li>
+                        <li>Precision high enough not to get muted (<b>&ge;70&ndash;80%</b>)</li>
+                        <li>The engine catches the seeded breaks a Playwright + Cursor setup waved through</li>
+                        <li>At least <b>two partners</b> say they'd keep it on if I took it away</li>
+                    </ul>
+                    <p>Miss precision &rarr; retune before building wider. Miss action rate &rarr; the problem isn't where I thought; back to Week 1 rather than scaling a thing nobody uses.</p>
+                </div>
+            </section>
+
+            <section class="sec">
+                <div class="sec-head">
+                    <div><span class="pill">B7 &middot; Roadmap</span><h2 class="h2">Model &rarr; per-change risk &rarr; <em>aggregate readiness</em></h2></div>
+                    <p class="muted">Build what developers adopt bottom-up, accumulate the per-change truth and trust underneath it, then convert that truth into the top-down signal a VP buys and renews on. Each phase produces the input the next one needs.</p>
+                </div>
+                <div class="phase"><div class="w">Months 0&ndash;3<em class="tag">Ship</em></div><div><h3>Ripple, narrow and real</h3><p>Productionize the thin PoC for partners' core services. Runs at PR time: non-blocking first, then opt-in blocking once precision clears the B6 threshold. Provenance-aware behavior on from day one. Add just enough agent surface to be useful: one-click "generate a test for this gap," no more. The goal isn't breadth, it's converting pilots into paying customers on visible escaped-defect reduction.</p></div></div>
+                <div class="phase"><div class="w">Months 3&ndash;6<em class="tag">Deepen</em></div><div><h3>Broaden the model, close the verification loop</h3><p>Expand from one bounded context to the whole app per customer; harden the incremental updater (staleness quietly kills trust). Where a path is unverified because an agent wrote both sides, automatically run/demand an independent check so <i>unverified &rarr; verified</i> without a human chasing it. Promote security &amp; authz invariants to first-class flags. Land 5&ndash;10 customers; instrument escaped-defect and cycle-time numbers as proof for the next phase.</p></div></div>
+                <div class="phase"><div class="w">Months 6&ndash;12<em class="tag ok">Second bet</em></div><div><h3>Release Intelligence &amp; Executive Reporting</h3><p>Turn per-change risk into a release-readiness signal an EM/VP acts on. The seed is already Ripple step 7. <b>Chosen over the other A2 options for two sequencing reasons:</b> it's the only bet unlocked precisely now (reporting is only as honest as the trusted model, which finally exists after two quarters), and "readiness" needs months of history to baseline. It also turns adoption into revenue: Ripple wins the developer bottom-up; Release Intelligence sells up to the budget-and-renewal owner.</p></div></div>
+                <div class="say">The roadmap goes <b>model &rarr; per-change risk &rarr; aggregate readiness</b>, and the business goes <b>engineer-loved &rarr; manager-bought &rarr; account-expanded</b>, on the same rails. Coverage/traceability and security-invariant flags ride along as fast-follows (the model produces them as a byproduct), but I don't name them as the headline second bet, because none of them changes <i>who's paying.</i> Release Intelligence does.</div>
+            </section>
+
+            <section class="sec">
+                <div class="sec-head">
+                    <div><span class="pill">What I did not build</span><h2 class="h2">What I did NOT build into this case study, <em>and what could be added</em></h2></div>
+                    <p class="muted">I scoped hard on purpose. Going deep on one surface beats sketching all of them, so I picked the Application Model &amp; Change-Risk Engine, defined one capability (Ripple) for Profile A, and left a lot on the floor. Here is what I cut, roughly in the order I'd pick it up.</p>
+                </div>
+                <div class="pair">
+                    <div class="note"><h3>1 &middot; The migration-of-trust plan for the 3,000 Selenium tests</h3><p>Profile A's real blocker isn't missing tests, it's a lead who stopped trusting the 3,000 they have at 40% flake. I sketched the principle (layer judgment on top, don't rip out test code) but not the mechanic: how Ripple ingests the existing suite, scores each test's independence and reliability, and quietly retires or down-weights the flakiest without a big-bang migration. This is the thing that actually closes the deal, and it deserved its own page.</p></div>
+                    <div class="note"><h3>2 &middot; A real B2 prototype with the failure paths, not just the happy path</h3><p>What I built shows signup to model to flagged PR to decision. Next I'd add the empty states that aren't pretty: the model that's gone stale on a fast-moving repo, the false-positive a reviewer dismisses (and how that dismissal trains the model down), and the first-run case where we have almost no requirements to ground invariants in. Onboarding is judged on the ugly states, not the clean one.</p></div>
+                    <div class="note"><h3>3 &middot; The false-positive / precision instrumentation in depth</h3><p>I named Flag Precision as the metric that decides whether the gate lives or dies, but I didn't design the feedback loop that keeps it high: how a dismissed flag feeds back, how I'd hold precision at 80%+ as the model broadens from one service to the whole app, and what the rollback is when precision drops. The whole product dies if it cries wolf, so this is closer to core than "nice to have."</p></div>
+                    <div class="note"><h3>4 &middot; Pricing, packaging, and the land-and-expand math</h3><p>The roadmap goes engineer-loved to manager-bought, but I didn't put numbers on it: what the developer-seat motion costs, where the Release Intelligence upsell prices, and how expansion tracks to "percent of the customer's app modeled." A PM should be able to defend the business model, not just the product.</p></div>
+                    <div class="note"><h3>5 &middot; The Profile B / compliance variant</h3><p>I committed to Profile A. But the same application model produces the compliance-grade attestation Profile B needs almost as a byproduct: "here is independent evidence this AI-written code is verified." I'd write the one-page version of how Ripple becomes a regulated-attestation surface, because it's the clearest second market and it pressure-tests whether the core really is general.</p></div>
+                    <div class="note"><h3>6 &middot; The cross-platform / embedded reach</h3><p>I claimed the semantic model reasons about intent rather than a DOM, which should hold for mobile and embedded stacks where the tools are weakest. I didn't prove it. The next step is one concrete worked example outside web: the claim is load-bearing for the moat and right now it's an assertion.</p></div>
+                </div>
+                <div class="say">The throughline of what I cut: I protected depth on the core mechanic and the primary user, and I deferred the things that make it a <b>business</b> and a <b>platform</b>: migration, pricing, the second market, and the harder edges of the prototype. If the core judgment is wrong, none of those matter; if it's right, those are the next steps.</div>
+            </section>
+
+            <section class="next">
+                <div><span class="pill" style="background:#2a2a31;color:#d9d9df">Case study</span><h2 class="h2" style="margin-top:18px">Ripple.</h2></div>
+                <a class="btn light" href="index.html">&larr; All product work</a>
+            </section>
+        </main>
+        <footer class="foot">
+            <span>&#169; OBITORS</span>
+            <nav>
+                <a href="mailto:ashutosh@obitors.com">ashutosh@obitors.com</a>
+                <a href="https://www.instagram.com/obitors/" rel="external" target="_blank">Instagram</a>
+                <a href="https://facebook.com/ASHUTOSH.OBITORS" rel="external" target="_blank">Facebook</a>
+                <a href="https://in.pinterest.com/obitors2/" rel="external" target="_blank">Pinterest</a>
+            </nav>
+        </footer>
+    </div>
+    <script src="js/site.js"></script>
+    <script async defer src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+    <noscript><img src="https://queue.simpleanalyticscdn.com/noscript.gif" alt="" /></noscript>
+</body>
+
+</html>

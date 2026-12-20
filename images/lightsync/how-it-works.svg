@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-label="How it works: the screen is captured, reduced to one colour, smoothed, and sent to the light over the local network">
+  <defs>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff7a59"/>
+      <stop offset="0.55" stop-color="#ec5c8e"/>
+      <stop offset="1" stop-color="#5b6cf0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .title { font-size: 17px; font-weight: 600; fill: #f2f4f8; }
+    .note { font-size: 13px; fill: #aab2c5; }
+    .num { font-size: 12px; font-weight: 600; fill: #7fa6ff; letter-spacing: 1px; }
+    .card { fill: #1b2030; stroke: #2e3650; stroke-width: 1; }
+    .link { stroke: #8b93a7; stroke-width: 2; fill: none; }
+  </style>
+
+  <rect width="960" height="300" rx="16" fill="#11141d"/>
+
+  <!-- 1 screen -->
+  <rect class="card" x="28" y="40" width="200" height="220" rx="12"/>
+  <text class="num" x="48" y="70">1  SCREEN</text>
+  <rect x="48" y="86" width="160" height="92" rx="6" fill="url(#screen)"/>
+  <rect x="112" y="178" width="32" height="10" fill="#3a4260"/>
+  <rect x="92" y="188" width="72" height="6" rx="3" fill="#3a4260"/>
+  <text class="title" x="48" y="224">Capture</text>
+  <text class="note" x="48" y="244">Shrunk to a 96 px thumbnail</text>
+
+  <path class="link" d="M236 150 H256"/>
+  <path d="M254 144 L262 150 L254 156 z" fill="#8b93a7"/>
+
+  <!-- 2 colour -->
+  <rect class="card" x="270" y="40" width="200" height="220" rx="12"/>
+  <text class="num" x="290" y="70">2  ONE COLOUR</text>
+  <g>
+    <rect x="290" y="86" width="36" height="28" rx="4" fill="#ff7a59"/>
+    <rect x="331" y="86" width="36" height="28" rx="4" fill="#f56a74"/>
+    <rect x="372" y="86" width="36" height="28" rx="4" fill="#ec5c8e"/>
+    <rect x="413" y="86" width="36" height="28" rx="4" fill="#3a3f52"/>
+    <rect x="290" y="118" width="36" height="28" rx="4" fill="#3a3f52"/>
+    <rect x="331" y="118" width="36" height="28" rx="4" fill="#d95fa6"/>
+    <rect x="372" y="118" width="36" height="28" rx="4" fill="#9a66d6"/>
+    <rect x="413" y="118" width="36" height="28" rx="4" fill="#5b6cf0"/>
+  </g>
+  <path d="M370 150 V160" stroke="#8b93a7" stroke-width="2"/>
+  <rect x="290" y="162" width="160" height="20" rx="6" fill="#ec5c8e"/>
+  <text class="title" x="290" y="224">Pick</text>
+  <text class="note" x="290" y="244">Vivid pixels count for more</text>
+
+  <path class="link" d="M478 150 H498"/>
+  <path d="M496 144 L504 150 L496 156 z" fill="#8b93a7"/>
+
+  <!-- 3 shape -->
+  <rect class="card" x="512" y="40" width="200" height="220" rx="12"/>
+  <text class="num" x="532" y="70">3  SHAPE</text>
+  <path d="M532 176 C 556 122, 624 98, 692 92" stroke="#7fa6ff" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M532 176 L 692 92" stroke="#3a4260" stroke-width="2" stroke-dasharray="4 5" fill="none"/>
+  <path d="M532 86 V182 H696" stroke="#3a4260" stroke-width="1.5" fill="none"/>
+  <text class="title" x="532" y="224">Tune</text>
+  <text class="note" x="532" y="244">Brightness curve, smoothing</text>
+
+  <path class="link" d="M720 150 H740"/>
+  <path d="M738 144 L746 150 L738 156 z" fill="#8b93a7"/>
+
+  <!-- 4 light -->
+  <rect class="card" x="754" y="40" width="178" height="220" rx="12"/>
+  <text class="num" x="774" y="70">4  LIGHT</text>
+  <rect x="774" y="150" width="138" height="34" rx="17" fill="#ec5c8e" opacity="0.16"/>
+  <rect x="780" y="156" width="126" height="22" rx="11" fill="#ec5c8e" opacity="0.3"/>
+  <rect x="786" y="161" width="114" height="12" rx="6" fill="#ec5c8e"/>
+  <path d="M822 118 a26 26 0 0 1 42 0 M831 128 a14 14 0 0 1 24 0" stroke="#7fa6ff" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="843" cy="138" r="3.5" fill="#7fa6ff"/>
+  <text class="title" x="774" y="224">Send</text>
+  <text class="note" x="774" y="244">Local Wi-Fi, no cloud</text>
+</svg>
