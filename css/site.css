@@ -422,3 +422,7 @@ figcaption small { color: #77777f; font-size: 13px; font-weight: 400; margin-lef
 @media (max-width: 640px) {
   .duo .card { min-height: 0; }
 }
+
+/* memory point */
+.feat.bloom, .stage.bloom { background: linear-gradient(165deg, #e4dcf7 0%, #f3dfe9 45%, #fbeee6 100%); }
+.stage.bloom::after { background: linear-gradient(to top, #f6f0ef 30%, rgba(246, 240, 239, 0)); }
